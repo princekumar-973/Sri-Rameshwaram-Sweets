@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sri Rameshwaram Sweets 🍬
 
-## Getting Started
+Welcome to **Sri Rameshwaram Sweets**, a modern and responsive e-commerce website inspired by the rich tradition of Indian mithai.
 
-First, run the development server:
+This project was built to provide a smooth online shopping experience where users can browse sweets, view detailed product information, and add items to their cart.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Live Demo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+https://sri-rameshwaram-sweets.vercel.app
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📂 GitHub Repository
 
-To learn more about Next.js, take a look at the following resources:
+https://github.com/princekumar-973/Sri-Rameshwaram-Sweets
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌟 About the Project
 
-## Deploy on Vercel
+Indian sweets are an important part of celebrations, festivals, and family traditions. This project brings that experience online with a clean and user-friendly interface.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Customers can explore popular sweets such as Kaju Katli, Motichoor Ladoo, Rasmalai, and Gulab Jamun, and place them in a shopping cart.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## ✨ Features
+
+- 🏠 Attractive home page
+- 🍭 Product listing page
+- 📄 Product detail page
+- 🛒 Shopping cart functionality
+- 📱 Fully responsive design
+- ℹ️ About page
+- 📞 Contact page
+- ⚡ Fast performance using Next.js
+
+---
+
+## 🛠️ Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- React Context API
+- Vercel
+
+---
+
+## 📁 Folder Structure
+
+```text
+src/
+├── app/
+│   ├── about/
+│   ├── cart/
+│   ├── contact/
+│   ├── products/
+│   └── page.tsx
+├── components/
+├── context/
+└── data/
+
+public/
+└── images/
